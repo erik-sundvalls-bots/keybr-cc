@@ -1,0 +1,11 @@
+diff --git a/node_modules/domutils/dist/index.js b/node_modules/domutils/dist/index.js
+index 6ad123e..1cca1e4 100644
+--- a/node_modules/domutils/dist/index.js
++++ b/node_modules/domutils/dist/index.js
+@@ -6,3 +6,6 @@ export * from "./querying.js";
+ export * from "./stringify.js";
+ export * from "./traversal.js";
+ //# sourceMappingURL=index.js.map
++// Re-export type guards removed in domutils 4 for consumers still on the domutils 3 API
++// (css-select 5/6, cheerio-select 2).
++export { isTag, isCDATA, isText, isComment, isDocument } from "domhandler";
